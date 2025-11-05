@@ -1,0 +1,15 @@
+@mixin row{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+@mixin center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@mixin row-reverse{
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+}

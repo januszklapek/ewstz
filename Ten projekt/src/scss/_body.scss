@@ -1,0 +1,6 @@
+@use "./variables" as *;
+@use "./mixins" as *;
+
+body{
+    background: linear-gradient(to right,$color8 30%,$color9 30%);
+}

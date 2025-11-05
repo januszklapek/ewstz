@@ -1,0 +1,69 @@
+@use "../core" as *;
+
+.navigation {
+  @include row;
+  align-items: center;
+  width: 100%;
+  height: 5vw;
+  background-color: $color4;
+  box-shadow: 0.1vw 0.1vw 0.1vw $color3;
+  @media (max-height: 900px) {
+    height: 16vw;
+    box-shadow: 0.1vw 0.1vw 0.1vw $color3;
+  }
+  @media (max-height: 800px) {
+    height: 20vw;
+    box-shadow: 0.1vw 0.1vw 0.1vw $color3;
+  }
+  h1 {
+    height: 5vw;
+    display: flex;
+    align-items: center;
+    padding-left: 1vw;
+    color: $color7;
+    font-size: 1.5vw;
+    @media (max-height: 900px) {
+      height: 15vw;
+      font-size: 4vw;
+    }
+    @media (max-height: 800px) {
+      height: 20vw;
+      font-size: 5vw;
+    }
+  }
+  &__row-reverse {
+    @include row-reverse;
+    padding-left: 73%;
+    @media (max-height: 900px) {
+      padding-left: 34%;
+    }
+    @media (max-height: 800px) {
+      padding-left: 18%;
+    }
+  }
+  ul {
+    @include row;
+    list-style-type: none;
+    font-size: 1vw;
+    width: $size-3;
+    margin: 0;
+    padding: 0;
+    @media (max-height: 900px) {
+      font-size: 3vw;
+    }
+    @media (max-height: 800px) {
+      font-size: 4vw;
+    }
+  }
+  a {
+    text-decoration: none;
+    color: aliceblue;
+  }
+  a:hover {
+    color: $color3;
+  }
+  &__row {
+    gap: 2vw;
+    list-style: none;
+  }
+}
